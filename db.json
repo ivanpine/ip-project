@@ -1,0 +1,1502 @@
+{
+  "terminals": [
+    {
+      "id": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "name": "Terminal-001",
+      "location": "Train Station",
+      "status": "maintenance",
+      "lastSeen": "2025-12-03T08:16:20.301Z",
+      "transactionCount": 792,
+      "createdAt": "2024-12-13T20:48:14.281Z"
+    },
+    {
+      "id": "e07150b2-24a4-47e4-b30b-b581ea151b67",
+      "name": "Terminal-002",
+      "location": "University Campus",
+      "status": "offline",
+      "lastSeen": "2025-12-04T23:37:02.080Z",
+      "transactionCount": 78,
+      "createdAt": "2025-04-21T11:10:33.402Z"
+    },
+    {
+      "id": "33c60f31-03dc-4676-b370-0eca561c38de",
+      "name": "Terminal-003",
+      "location": "University Campus",
+      "status": "maintenance",
+      "lastSeen": "2025-12-03T21:58:08.435Z",
+      "transactionCount": 785,
+      "createdAt": "2025-12-03T11:57:16.589Z"
+    },
+    {
+      "id": "23022788-bfe4-4ec3-b45b-a6a014ea363a",
+      "name": "Terminal-004",
+      "location": "Hospital Lobby",
+      "status": "offline",
+      "lastSeen": "2025-11-30T20:55:59.826Z",
+      "transactionCount": 282,
+      "createdAt": "2025-01-01T16:29:37.682Z"
+    },
+    {
+      "id": "c6e55102-705f-4c83-a1df-7ab82a0667b6",
+      "name": "Terminal-005",
+      "location": "Business District",
+      "status": "maintenance",
+      "lastSeen": "2025-12-04T13:25:32.034Z",
+      "transactionCount": 4,
+      "createdAt": "2025-03-06T09:14:02.897Z"
+    },
+    {
+      "id": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "name": "Terminal-006",
+      "location": "University Campus",
+      "status": "offline",
+      "lastSeen": "2025-12-04T16:27:44.197Z",
+      "transactionCount": 642,
+      "createdAt": "2025-06-21T08:31:56.311Z"
+    },
+    {
+      "id": "1d309940-be94-4071-9f51-b150feef50da",
+      "name": "Terminal-007",
+      "location": "University Campus",
+      "status": "offline",
+      "lastSeen": "2025-12-06T07:29:00.545Z",
+      "transactionCount": 917,
+      "createdAt": "2025-07-08T01:39:26.853Z"
+    },
+    {
+      "id": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "name": "Terminal-008",
+      "location": "Train Station",
+      "status": "online",
+      "lastSeen": "2025-11-30T22:03:33.559Z",
+      "transactionCount": 152,
+      "createdAt": "2025-01-20T09:51:08.032Z"
+    },
+    {
+      "id": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "name": "Terminal-009",
+      "location": "Business District",
+      "status": "offline",
+      "lastSeen": "2025-12-02T08:22:02.057Z",
+      "transactionCount": 363,
+      "createdAt": "2025-06-12T17:51:07.563Z"
+    },
+    {
+      "id": "05efda70-3fe7-4d3b-8969-7e1abf260e91",
+      "name": "Terminal-010",
+      "location": "Airport Terminal",
+      "status": "online",
+      "lastSeen": "2025-12-06T01:20:47.045Z",
+      "transactionCount": 116,
+      "createdAt": "2025-11-21T09:46:02.197Z"
+    },
+    {
+      "id": "2d0517c9-4d82-49e6-bd1b-6c8631c8425c",
+      "name": "Terminal-011",
+      "location": "Train Station",
+      "status": "offline",
+      "lastSeen": "2025-12-01T12:48:44.898Z",
+      "transactionCount": 393,
+      "createdAt": "2025-09-26T21:20:57.994Z"
+    },
+    {
+      "id": "cdd8f0c1-9547-4169-b110-7713e99024fb",
+      "name": "Terminal-012",
+      "location": "University Campus",
+      "status": "online",
+      "lastSeen": "2025-12-05T01:44:46.906Z",
+      "transactionCount": 251,
+      "createdAt": "2025-02-15T09:39:23.362Z"
+    },
+    {
+      "id": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "name": "Terminal-013",
+      "location": "Airport Terminal",
+      "status": "online",
+      "lastSeen": "2025-12-01T21:15:28.335Z",
+      "transactionCount": 96,
+      "createdAt": "2025-09-03T05:55:37.751Z"
+    },
+    {
+      "id": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "name": "Terminal-014",
+      "location": "City Center",
+      "status": "online",
+      "lastSeen": "2025-11-30T14:36:15.433Z",
+      "transactionCount": 670,
+      "createdAt": "2025-02-11T03:33:00.766Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "7706862c-82ba-4863-a7e5-da16ceda3168",
+      "terminalId": "1d309940-be94-4071-9f51-b150feef50da",
+      "terminalName": "Terminal-007",
+      "amount": 145.62,
+      "status": "pending",
+      "timestamp": "2025-11-29T23:08:53.864Z",
+      "customerId": "d56049ce-38db-497e-a1e9-bb4e046f6522",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "b7a3e84e-fd4f-405c-be78-20a20892573e",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 538.64,
+      "status": "success",
+      "timestamp": "2025-11-20T20:45:56.674Z",
+      "customerId": "d119d905-5f4e-4975-b53a-cc7bc6fa3fef",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "fdca33dc-9bdd-4b07-942b-88e6f20c53af",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 254.54,
+      "status": "failed",
+      "timestamp": "2025-11-13T10:18:25.742Z",
+      "customerId": "6ea5f6d8-9cea-4537-b841-9503286b4fdb",
+      "paymentMethod": "cash",
+      "errorMessage": "Network timeout"
+    },
+    {
+      "id": "9ca3c44a-baba-4fd2-a006-da59ac74a763",
+      "terminalId": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "terminalName": "Terminal-001",
+      "amount": 479.93,
+      "status": "failed",
+      "timestamp": "2025-11-07T03:48:01.307Z",
+      "customerId": "80b85880-3488-44b8-b0b5-ee5626ab1343",
+      "paymentMethod": "cash",
+      "errorMessage": "Connection lost"
+    },
+    {
+      "id": "16879c40-6881-41b1-8547-a6ae9de7b851",
+      "terminalId": "cdd8f0c1-9547-4169-b110-7713e99024fb",
+      "terminalName": "Terminal-012",
+      "amount": 629.14,
+      "status": "pending",
+      "timestamp": "2025-11-28T02:41:13.842Z",
+      "customerId": "c73914f4-3f8d-4670-9c54-5e1021574bbb",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "6495eb9e-7dda-4dfa-b5eb-f7947691caba",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 526.99,
+      "status": "success",
+      "timestamp": "2025-12-02T06:50:47.182Z",
+      "customerId": "5ed52324-1f04-4f42-be8b-87ebff690688",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "78b286ad-dd4d-4386-b88b-07e57089dae2",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 437.42,
+      "status": "pending",
+      "timestamp": "2025-12-02T00:34:42.270Z",
+      "customerId": "bbf1380f-65f2-4cfc-ba56-c5a930d98786",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "748877ec-8dc8-4ab1-ae64-708273c8c987",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "terminalName": "Terminal-008",
+      "amount": 967.15,
+      "status": "success",
+      "timestamp": "2025-12-03T06:12:26.509Z",
+      "customerId": "6aa83cdf-8ce9-4958-99a3-7e146da74fcf",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "f74c1366-be51-414c-910d-c7b2daf34d80",
+      "terminalId": null,
+      "terminalName": "Terminal-015",
+      "amount": 785.81,
+      "status": "pending",
+      "timestamp": "2025-11-20T11:38:39.631Z",
+      "customerId": "a11e3933-bee9-498d-b95c-21ccaadf4cc6",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "e51c6f1a-c05f-4b30-97d6-15264fdf3d1f",
+      "terminalId": "33c60f31-03dc-4676-b370-0eca561c38de",
+      "terminalName": "Terminal-003",
+      "amount": 793.45,
+      "status": "success",
+      "timestamp": "2025-11-23T00:02:42.080Z",
+      "customerId": "5b849dbb-c0c9-46d5-a32b-3a98d0dd9a69",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "dbf2352f-5ce4-4b0d-a622-62be3890fe96",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 597.05,
+      "status": "success",
+      "timestamp": "2025-11-09T04:35:44.003Z",
+      "customerId": "192e02fc-5423-45cf-9520-9c275581d0f9",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "d15fce05-843c-4e6e-9e39-e2b272b0ff60",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "terminalName": "Terminal-008",
+      "amount": 709.59,
+      "status": "failed",
+      "timestamp": "2025-11-19T00:28:48.483Z",
+      "customerId": "e5bb28dd-3030-403c-93d8-e01b9b840c08",
+      "paymentMethod": "card",
+      "errorMessage": "Insufficient funds"
+    },
+    {
+      "id": "a005cd06-2e02-429e-90e0-3f35b0fafc48",
+      "terminalId": "05efda70-3fe7-4d3b-8969-7e1abf260e91",
+      "terminalName": "Terminal-010",
+      "amount": 631.09,
+      "status": "success",
+      "timestamp": "2025-11-11T03:04:06.290Z",
+      "customerId": "2745f43b-0c82-4e61-8254-a387531c7934",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "9d6d6cb3-744c-4486-befd-43bfa9f11479",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "terminalName": "Terminal-006",
+      "amount": 448.94,
+      "status": "failed",
+      "timestamp": "2025-11-30T09:48:23.371Z",
+      "customerId": "659d01d6-c0f6-440f-a426-473727a91c69",
+      "paymentMethod": "mobile",
+      "errorMessage": "Terminal error"
+    },
+    {
+      "id": "1e50e376-a44a-4198-95ce-6647f49ad236",
+      "terminalId": null,
+      "terminalName": "Terminal-015",
+      "amount": 635.48,
+      "status": "pending",
+      "timestamp": "2025-12-05T01:13:56.072Z",
+      "customerId": "6ba6d367-ab6a-4ffe-9955-deb3a87af01c",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "bfcfede6-9902-46d7-891e-d38a4e91d0e2",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 607.45,
+      "status": "failed",
+      "timestamp": "2025-11-14T17:10:52.294Z",
+      "customerId": "e6e4e10a-14d1-4917-b4ed-c24293f78e3c",
+      "paymentMethod": "card",
+      "errorMessage": "Terminal error"
+    },
+    {
+      "id": "83dec859-d4fe-4f17-90a8-d084c8fe04c2",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "terminalName": "Terminal-008",
+      "amount": 440.48,
+      "status": "failed",
+      "timestamp": "2025-11-13T06:49:24.141Z",
+      "customerId": "749e1693-d0f0-46e7-84f7-9e13f054b2dc",
+      "paymentMethod": "cash",
+      "errorMessage": "Card declined"
+    },
+    {
+      "id": "948361d1-297b-48bb-886f-0a4004ba6212",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 458.08,
+      "status": "pending",
+      "timestamp": "2025-11-17T01:51:28.431Z",
+      "customerId": "36f6f3a0-358e-494b-8c88-1c4e3d0183f1",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "fd630ff8-4e3b-48cb-9b03-3e8bfa4129e4",
+      "terminalId": "e07150b2-24a4-47e4-b30b-b581ea151b67",
+      "terminalName": "Terminal-002",
+      "amount": 858.79,
+      "status": "pending",
+      "timestamp": "2025-11-07T00:57:15.537Z",
+      "customerId": "62695b4f-28b7-45a0-9e9e-35868c77ebe0",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "e6589ebe-3c9a-46c9-8b94-9036d1f2e0c2",
+      "terminalId": null,
+      "terminalName": "Terminal-015",
+      "amount": 937.91,
+      "status": "pending",
+      "timestamp": "2025-11-07T11:31:50.917Z",
+      "customerId": "7c00fca8-1d71-4555-9010-bb3c8ce1c52f",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "d2d0f620-0296-4407-a0c5-5324ba266f85",
+      "terminalId": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "terminalName": "Terminal-001",
+      "amount": 917.67,
+      "status": "success",
+      "timestamp": "2025-11-26T18:55:52.906Z",
+      "customerId": "80006bf9-5862-4ffa-9b5d-4d65c7300162",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "a2bf6b21-90bf-4629-aeb7-899a22e1c4f0",
+      "terminalId": "2d0517c9-4d82-49e6-bd1b-6c8631c8425c",
+      "terminalName": "Terminal-011",
+      "amount": 157.76,
+      "status": "pending",
+      "timestamp": "2025-11-14T08:24:44.357Z",
+      "customerId": "47d48c8f-690e-4aea-b891-7b769f6d7c78",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "468db451-a056-4229-af37-d8dc9ad3adb3",
+      "terminalId": "1d309940-be94-4071-9f51-b150feef50da",
+      "terminalName": "Terminal-007",
+      "amount": 847.36,
+      "status": "failed",
+      "timestamp": "2025-11-21T08:23:38.101Z",
+      "customerId": "3f5bdd5a-24fa-494c-bc12-e009e8c238fe",
+      "paymentMethod": "card",
+      "errorMessage": "Connection lost"
+    },
+    {
+      "id": "46da0115-f279-422b-8a32-53e836d45ded",
+      "terminalId": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "terminalName": "Terminal-001",
+      "amount": 135.71,
+      "status": "pending",
+      "timestamp": "2025-12-03T13:59:07.505Z",
+      "customerId": "b8ef49bc-85ac-47e2-82f8-244da8c78891",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "0f75da8f-81be-4952-84ce-c09504b11a1c",
+      "terminalId": "33c60f31-03dc-4676-b370-0eca561c38de",
+      "terminalName": "Terminal-003",
+      "amount": 276.26,
+      "status": "success",
+      "timestamp": "2025-11-27T10:59:37.242Z",
+      "customerId": "ccb26594-8f11-4a69-9b22-63b378e57e8d",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "896a30d8-fe2d-4d3a-8626-55cab06faffe",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "terminalName": "Terminal-006",
+      "amount": 680.52,
+      "status": "success",
+      "timestamp": "2025-11-19T11:43:21.575Z",
+      "customerId": "1e903adc-c801-466e-af88-b0956127a524",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "29bae3bd-7072-4d5d-8877-00e74eac2612",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 789.15,
+      "status": "failed",
+      "timestamp": "2025-11-18T19:43:01.980Z",
+      "customerId": "324d4e7e-e83d-45fb-bb44-6568887f4d64",
+      "paymentMethod": "mobile",
+      "errorMessage": "Terminal error"
+    },
+    {
+      "id": "1c9f426e-22f3-417d-90df-6d25123b96a1",
+      "terminalId": null,
+      "terminalName": "Terminal-015",
+      "amount": 914.41,
+      "status": "failed",
+      "timestamp": "2025-11-21T17:20:17.789Z",
+      "customerId": "1f971a7b-d29f-4161-86da-a61f1083e25f",
+      "paymentMethod": "mobile",
+      "errorMessage": "Network timeout"
+    },
+    {
+      "id": "112bd004-c75d-468e-a086-39cd4b5422eb",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "terminalName": "Terminal-008",
+      "amount": 556.1,
+      "status": "failed",
+      "timestamp": "2025-11-30T06:48:25.810Z",
+      "customerId": "25faba4a-a64e-433a-908f-72c3098255e3",
+      "paymentMethod": "cash",
+      "errorMessage": "Card declined"
+    },
+    {
+      "id": "449e3bf1-cbeb-4be3-aada-a72acb2b7e88",
+      "terminalId": "c6e55102-705f-4c83-a1df-7ab82a0667b6",
+      "terminalName": "Terminal-005",
+      "amount": 925.97,
+      "status": "failed",
+      "timestamp": "2025-11-13T04:08:40.133Z",
+      "customerId": "9abbe638-078b-42ef-a3c5-d581cf12ba0f",
+      "paymentMethod": "cash",
+      "errorMessage": "Card declined"
+    },
+    {
+      "id": "94c40592-25fa-4b28-bd9b-8ed8d076b462",
+      "terminalId": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "terminalName": "Terminal-001",
+      "amount": 918.8,
+      "status": "pending",
+      "timestamp": "2025-11-12T15:25:34.659Z",
+      "customerId": "e5318fc6-ba0b-42a4-adf3-c1137e836df5",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "66623554-d60c-46aa-b2d4-0fe1d003b187",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 279.21,
+      "status": "success",
+      "timestamp": "2025-11-25T06:49:07.138Z",
+      "customerId": "ea0936ce-1834-4345-bce5-6a1dadd83773",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "858ee0ed-2b54-41c4-bde2-78b4f3f2d788",
+      "terminalId": null,
+      "terminalName": "Terminal-015",
+      "amount": 534.09,
+      "status": "pending",
+      "timestamp": "2025-11-21T09:38:38.799Z",
+      "customerId": "fa35acfc-03d7-4fa0-880a-8d7a8e97034c",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "c09c3c4b-29c6-40e7-8e5d-e58ecc01cd9d",
+      "terminalId": "33c60f31-03dc-4676-b370-0eca561c38de",
+      "terminalName": "Terminal-003",
+      "amount": 457.59,
+      "status": "pending",
+      "timestamp": "2025-11-14T01:42:41.311Z",
+      "customerId": "4856b049-59ff-4e1b-818b-af1ed27bb933",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "6541146a-3dc9-49a4-90b7-0320163d2d62",
+      "terminalId": "23022788-bfe4-4ec3-b45b-a6a014ea363a",
+      "terminalName": "Terminal-004",
+      "amount": 974.39,
+      "status": "success",
+      "timestamp": "2025-11-15T20:20:50.910Z",
+      "customerId": "91068948-73ec-44ad-be27-6cd1504fcb3c",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "0507bc36-6a7e-498c-b5b3-75fdfc838723",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 900.55,
+      "status": "pending",
+      "timestamp": "2025-12-02T23:32:39.101Z",
+      "customerId": "8dff1b90-2d35-46c9-9b2b-dfbdb96c31a9",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "2ae7a7d3-2935-4c99-9a50-5bed550e82ac",
+      "terminalId": "c6e55102-705f-4c83-a1df-7ab82a0667b6",
+      "terminalName": "Terminal-005",
+      "amount": 741.15,
+      "status": "pending",
+      "timestamp": "2025-11-13T01:42:23.175Z",
+      "customerId": "c1319b4c-167b-4513-8e4b-4e9199e9ad8c",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "da15d10b-a73d-48a2-a3d0-e63655b9ed78",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 429.64,
+      "status": "pending",
+      "timestamp": "2025-11-10T11:46:11.693Z",
+      "customerId": "31f02b33-752c-4028-914c-95c28c4b437a",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "bee3af17-1920-4d37-8957-62824f2e3abe",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 919.49,
+      "status": "success",
+      "timestamp": "2025-11-14T10:23:33.041Z",
+      "customerId": "922ca86b-2ca7-4fb8-89f2-cea5c4249955",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "9bc07f77-d88a-4f1c-a045-6b3626f6d526",
+      "terminalId": "23022788-bfe4-4ec3-b45b-a6a014ea363a",
+      "terminalName": "Terminal-004",
+      "amount": 31.77,
+      "status": "failed",
+      "timestamp": "2025-11-27T08:39:22.255Z",
+      "customerId": "8fe314c4-e237-49aa-a5d8-060c51d04ef3",
+      "paymentMethod": "mobile",
+      "errorMessage": "Card declined"
+    },
+    {
+      "id": "90834073-86d3-4262-bf98-ffe1b7254cb6",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 629.48,
+      "status": "success",
+      "timestamp": "2025-11-21T03:35:39.265Z",
+      "customerId": "d0e24969-4ec2-4f8c-9a86-b37995a4a5af",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "1ac03a68-1179-49bb-9e03-365c53b608f3",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 478.61,
+      "status": "pending",
+      "timestamp": "2025-12-03T18:06:57.625Z",
+      "customerId": "be2b5501-454f-4d09-b12a-f0bce9c93c3d",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "d79ed207-429d-4309-b18d-6cb51c9b7dc2",
+      "terminalId": "33c60f31-03dc-4676-b370-0eca561c38de",
+      "terminalName": "Terminal-003",
+      "amount": 793.96,
+      "status": "pending",
+      "timestamp": "2025-11-09T13:12:49.198Z",
+      "customerId": "8ed30b0c-e631-422b-ab0c-3ab5cb3ebd56",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "86948c88-2fa2-435e-ba10-78fe94301e63",
+      "terminalId": "33c60f31-03dc-4676-b370-0eca561c38de",
+      "terminalName": "Terminal-003",
+      "amount": 649.7,
+      "status": "failed",
+      "timestamp": "2025-11-28T10:51:36.427Z",
+      "customerId": "7d7d0876-4bf3-495b-9026-58aa47a18cd4",
+      "paymentMethod": "card",
+      "errorMessage": "Insufficient funds"
+    },
+    {
+      "id": "67c2de29-d3ab-45d6-bc64-7a719050c2cc",
+      "terminalId": "c6e55102-705f-4c83-a1df-7ab82a0667b6",
+      "terminalName": "Terminal-005",
+      "amount": 923.95,
+      "status": "failed",
+      "timestamp": "2025-11-07T12:40:46.592Z",
+      "customerId": "368a6975-4d0a-435f-8414-cb0443752914",
+      "paymentMethod": "cash",
+      "errorMessage": "Card declined"
+    },
+    {
+      "id": "13ea4c3d-b7cf-4634-b976-4817f90abc6c",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 138.79,
+      "status": "failed",
+      "timestamp": "2025-11-11T03:10:15.056Z",
+      "customerId": "61aa63a9-0cde-4e63-94df-3be22d034452",
+      "paymentMethod": "card",
+      "errorMessage": "Terminal error"
+    },
+    {
+      "id": "c1cbf166-6dc6-4cb3-8f4a-fa7eaa6dc7db",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "terminalName": "Terminal-006",
+      "amount": 551.67,
+      "status": "failed",
+      "timestamp": "2025-11-09T14:16:08.893Z",
+      "customerId": "379391e7-cded-4d15-b6e5-45b1f7ef1ffd",
+      "paymentMethod": "card",
+      "errorMessage": "Terminal error"
+    },
+    {
+      "id": "efe54ff2-7d78-4729-b9bf-a60f1d38fee6",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 647.11,
+      "status": "pending",
+      "timestamp": "2025-11-27T13:38:23.353Z",
+      "customerId": "2c47bf74-21db-438f-a9ae-51fc868815ea",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "114a44b7-8e6e-4a0d-b45f-0d597fafb273",
+      "terminalId": "1d309940-be94-4071-9f51-b150feef50da",
+      "terminalName": "Terminal-007",
+      "amount": 910.83,
+      "status": "pending",
+      "timestamp": "2025-12-03T15:45:50.112Z",
+      "customerId": "ea730af5-43cd-41db-aa25-d84a72c07057",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "966fdbfa-88bb-4e81-938d-0aea45da7053",
+      "terminalId": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "terminalName": "Terminal-001",
+      "amount": 440.66,
+      "status": "success",
+      "timestamp": "2025-11-18T21:11:11.223Z",
+      "customerId": "f78e7bcd-5de7-4a4a-ad15-c9a080d62d1a",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "246f23e6-2dc0-451a-9c3a-f56745e44545",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 117.53,
+      "status": "pending",
+      "timestamp": "2025-11-24T10:57:57.068Z",
+      "customerId": "37f7d3b9-2675-48a8-bea3-8074acfed39f",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "3ac7b08a-88e3-4892-b0a1-ccd602f8ec1e",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 680.53,
+      "status": "pending",
+      "timestamp": "2025-11-21T21:58:13.959Z",
+      "customerId": "2c7616dd-b40d-4fd5-bc74-3d932a9e1c70",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "cae10052-41de-40f2-b1bb-e4fab32433c3",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "terminalName": "Terminal-006",
+      "amount": 82.85,
+      "status": "failed",
+      "timestamp": "2025-12-04T00:17:16.371Z",
+      "customerId": "b17de5ea-9758-42c1-9d0d-1ea3ab75e807",
+      "paymentMethod": "cash",
+      "errorMessage": "Insufficient funds"
+    },
+    {
+      "id": "e4639cd6-af36-44ba-908c-b8e5c1ccdf0d",
+      "terminalId": "cdd8f0c1-9547-4169-b110-7713e99024fb",
+      "terminalName": "Terminal-012",
+      "amount": 102.71,
+      "status": "pending",
+      "timestamp": "2025-12-02T02:15:36.575Z",
+      "customerId": "f436c03f-63a5-4bdd-ac45-bf3eeeeeaa13",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "8503592c-522d-4e35-a0fe-fca381b401c0",
+      "terminalId": "1d309940-be94-4071-9f51-b150feef50da",
+      "terminalName": "Terminal-007",
+      "amount": 817.1,
+      "status": "success",
+      "timestamp": "2025-11-23T11:38:39.186Z",
+      "customerId": "725dd5fe-5cd4-4369-8d76-c8cf17f24571",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "122cdaf7-0fc1-474a-b652-7f4b79625cc5",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "terminalName": "Terminal-008",
+      "amount": 84.89,
+      "status": "success",
+      "timestamp": "2025-11-19T00:27:35.095Z",
+      "customerId": "641f5b59-903d-4a7e-a588-8efa6d8e708f",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "aeab2703-b112-4761-ab82-43e2208432a5",
+      "terminalId": "1d309940-be94-4071-9f51-b150feef50da",
+      "terminalName": "Terminal-007",
+      "amount": 273.23,
+      "status": "success",
+      "timestamp": "2025-11-12T16:44:22.380Z",
+      "customerId": "2a5db17a-7518-46ad-b49a-dbbc7147ef6a",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "0e819488-39cc-4b8b-8875-1f32786fea5b",
+      "terminalId": "23022788-bfe4-4ec3-b45b-a6a014ea363a",
+      "terminalName": "Terminal-004",
+      "amount": 501.59,
+      "status": "failed",
+      "timestamp": "2025-11-30T13:05:49.537Z",
+      "customerId": "2bbeb3f3-8aef-4d4f-96d4-cc230f76e54b",
+      "paymentMethod": "mobile",
+      "errorMessage": "Network timeout"
+    },
+    {
+      "id": "81651bc4-526f-4373-a050-c3228724940e",
+      "terminalId": null,
+      "terminalName": "Terminal-015",
+      "amount": 206.63,
+      "status": "failed",
+      "timestamp": "2025-11-20T20:38:36.339Z",
+      "customerId": "b6658f28-fdac-4186-86e9-bf02debd6f80",
+      "paymentMethod": "cash",
+      "errorMessage": "Network timeout"
+    },
+    {
+      "id": "4099d17c-aec8-48d8-83ca-b53907d395e3",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 927.34,
+      "status": "success",
+      "timestamp": "2025-11-17T16:41:59.572Z",
+      "customerId": "65157a3d-1f05-4852-8421-5f6a0e3b3698",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "0c923c05-4173-4af3-a9ba-2b204de2795e",
+      "terminalId": "c6e55102-705f-4c83-a1df-7ab82a0667b6",
+      "terminalName": "Terminal-005",
+      "amount": 40.43,
+      "status": "success",
+      "timestamp": "2025-11-18T03:14:17.111Z",
+      "customerId": "257531aa-e0e3-47f4-988c-ef889fea7342",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "8b7dda17-a94b-4ce5-a08f-d76e79255f9f",
+      "terminalId": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "terminalName": "Terminal-001",
+      "amount": 429.06,
+      "status": "failed",
+      "timestamp": "2025-12-04T20:07:16.264Z",
+      "customerId": "5ccaaebd-c732-4556-9ad8-bb1ab07c4342",
+      "paymentMethod": "mobile",
+      "errorMessage": "Card declined"
+    },
+    {
+      "id": "f13dd94a-d448-41ec-acd3-d8029e09a0bf",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 959.26,
+      "status": "pending",
+      "timestamp": "2025-11-23T08:58:34.963Z",
+      "customerId": "e5c91262-bdab-426b-a85c-d83e45a7e6cc",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "3a1a4b86-02a2-4d32-a449-3c90519eb115",
+      "terminalId": "05efda70-3fe7-4d3b-8969-7e1abf260e91",
+      "terminalName": "Terminal-010",
+      "amount": 66.35,
+      "status": "failed",
+      "timestamp": "2025-11-17T03:39:24.453Z",
+      "customerId": "7a9e1a82-58e2-425e-a04c-b9421adb8d4a",
+      "paymentMethod": "mobile",
+      "errorMessage": "Network timeout"
+    },
+    {
+      "id": "b7962ed2-826a-4b78-9890-29b66e34bf74",
+      "terminalId": "1d309940-be94-4071-9f51-b150feef50da",
+      "terminalName": "Terminal-007",
+      "amount": 981.78,
+      "status": "failed",
+      "timestamp": "2025-11-08T22:22:12.863Z",
+      "customerId": "95872afb-0c1c-4743-97b3-a9d0576e93bf",
+      "paymentMethod": "card",
+      "errorMessage": "Insufficient funds"
+    },
+    {
+      "id": "b2086a4a-008b-4919-be81-01c493ddba1e",
+      "terminalId": "e07150b2-24a4-47e4-b30b-b581ea151b67",
+      "terminalName": "Terminal-002",
+      "amount": 617.43,
+      "status": "failed",
+      "timestamp": "2025-11-28T22:54:40.903Z",
+      "customerId": "9231be8d-9ca7-4d89-91fd-a0d834757025",
+      "paymentMethod": "card",
+      "errorMessage": "Card declined"
+    },
+    {
+      "id": "8426ff1f-1586-4d3b-9bdc-e39f22d0a0c6",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "terminalName": "Terminal-006",
+      "amount": 728.09,
+      "status": "success",
+      "timestamp": "2025-11-24T14:40:09.166Z",
+      "customerId": "1bc929b2-5486-458e-9d14-9dd80c5b9166",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "01e9e5a9-5af8-43c3-8c39-c5ac3b2a5ddf",
+      "terminalId": "33c60f31-03dc-4676-b370-0eca561c38de",
+      "terminalName": "Terminal-003",
+      "amount": 537.82,
+      "status": "success",
+      "timestamp": "2025-11-21T10:32:41.335Z",
+      "customerId": "07a958ef-8210-4aa1-8675-931956a7eefc",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "6e89d29f-9985-4761-b90f-b5a4fb1a02d2",
+      "terminalId": "33c60f31-03dc-4676-b370-0eca561c38de",
+      "terminalName": "Terminal-003",
+      "amount": 356.62,
+      "status": "failed",
+      "timestamp": "2025-11-20T19:15:47.992Z",
+      "customerId": "fbb62035-770a-4de3-9e7c-76488f1c691b",
+      "paymentMethod": "mobile",
+      "errorMessage": "Connection lost"
+    },
+    {
+      "id": "5cf672ba-41f1-4975-b64e-e0df37dd3e8f",
+      "terminalId": "23022788-bfe4-4ec3-b45b-a6a014ea363a",
+      "terminalName": "Terminal-004",
+      "amount": 310.29,
+      "status": "pending",
+      "timestamp": "2025-11-23T21:26:28.909Z",
+      "customerId": "dc4c8533-d690-4284-9549-6f0f743cfabe",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "540e74d9-f618-4e71-9fdc-43cc0d4d1b7f",
+      "terminalId": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "terminalName": "Terminal-001",
+      "amount": 258.86,
+      "status": "success",
+      "timestamp": "2025-11-27T09:30:39.422Z",
+      "customerId": "4ff0e59b-2165-4840-868f-835fa19b5788",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "8f16013b-5700-4980-94e5-6d69104583d2",
+      "terminalId": null,
+      "terminalName": "Terminal-015",
+      "amount": 682.63,
+      "status": "failed",
+      "timestamp": "2025-11-14T22:53:05.950Z",
+      "customerId": "9f4762f8-b2ab-4490-8c2f-bebf44ab535c",
+      "paymentMethod": "cash",
+      "errorMessage": "Terminal error"
+    },
+    {
+      "id": "2a333708-8408-4cbb-9de5-726ee4bfa65a",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 509.59,
+      "status": "pending",
+      "timestamp": "2025-11-12T09:21:31.257Z",
+      "customerId": "3b74c909-97d0-4b26-9ca6-168d2359156d",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "1e3e29ae-edd4-44b3-89a5-f750a45d890a",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 106.61,
+      "status": "failed",
+      "timestamp": "2025-11-07T23:29:26.024Z",
+      "customerId": "91ff9469-4843-471a-a058-6f92952a80e9",
+      "paymentMethod": "card",
+      "errorMessage": "Card declined"
+    },
+    {
+      "id": "631e0d25-7ce4-420b-aac8-093f7b88c4d2",
+      "terminalId": "05efda70-3fe7-4d3b-8969-7e1abf260e91",
+      "terminalName": "Terminal-010",
+      "amount": 418.88,
+      "status": "success",
+      "timestamp": "2025-11-20T01:10:42.077Z",
+      "customerId": "d02c8d50-be85-4e75-8a5d-0f3dfe9230fa",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "6ee0740e-61d5-4bf7-9cfd-8a2451189e6e",
+      "terminalId": "c6e55102-705f-4c83-a1df-7ab82a0667b6",
+      "terminalName": "Terminal-005",
+      "amount": 690.51,
+      "status": "success",
+      "timestamp": "2025-11-13T12:15:44.135Z",
+      "customerId": "b6b5452c-7646-43c1-a5eb-20d0b7c79fc8",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "e48b2efa-7d0e-4283-ab22-90adba61becc",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "terminalName": "Terminal-006",
+      "amount": 434.73,
+      "status": "success",
+      "timestamp": "2025-11-18T11:00:14.143Z",
+      "customerId": "965456c2-29ba-4b04-8cd5-66b946016be5",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "f3e8eb49-5b31-4545-acd0-7d9fc1b722da",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 664.74,
+      "status": "pending",
+      "timestamp": "2025-12-04T15:28:06.463Z",
+      "customerId": "010f0ca1-c766-40bc-bcf8-5b251c2f01f6",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "466526ea-2b6f-4156-9605-17276eff93c8",
+      "terminalId": "c6e55102-705f-4c83-a1df-7ab82a0667b6",
+      "terminalName": "Terminal-005",
+      "amount": 317.36,
+      "status": "failed",
+      "timestamp": "2025-11-08T12:05:30.207Z",
+      "customerId": "20540655-b740-456b-8ade-d0469c11a109",
+      "paymentMethod": "cash",
+      "errorMessage": "Terminal error"
+    },
+    {
+      "id": "b3a15cbe-6aaa-4e9c-8fdf-9a93be12b3f8",
+      "terminalId": "05efda70-3fe7-4d3b-8969-7e1abf260e91",
+      "terminalName": "Terminal-010",
+      "amount": 799.54,
+      "status": "success",
+      "timestamp": "2025-11-26T06:48:30.974Z",
+      "customerId": "d542591b-42f6-42fb-94cd-54d010b8f032",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "208d1d88-1391-4014-91ff-529fe51d7bae",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 59.27,
+      "status": "pending",
+      "timestamp": "2025-11-26T18:26:23.350Z",
+      "customerId": "164bdc8c-aede-4e4f-8856-a4a4ef7aaf27",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "8bb99d1a-b184-4ecb-a1a5-44fdce3e8d8c",
+      "terminalId": "2d0517c9-4d82-49e6-bd1b-6c8631c8425c",
+      "terminalName": "Terminal-011",
+      "amount": 202.47,
+      "status": "failed",
+      "timestamp": "2025-11-29T14:20:58.029Z",
+      "customerId": "575301d5-5037-438d-8222-17949a899b3c",
+      "paymentMethod": "card",
+      "errorMessage": "Insufficient funds"
+    },
+    {
+      "id": "5f40ed74-9bac-4876-b700-a99f3aee797c",
+      "terminalId": "23022788-bfe4-4ec3-b45b-a6a014ea363a",
+      "terminalName": "Terminal-004",
+      "amount": 357.07,
+      "status": "success",
+      "timestamp": "2025-12-06T10:38:07.207Z",
+      "customerId": "bc014a75-df18-49dc-bcff-5725552687fd",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "d268e197-742b-4fd5-8958-558716cdc444",
+      "terminalId": null,
+      "terminalName": "Terminal-015",
+      "amount": 175.11,
+      "status": "failed",
+      "timestamp": "2025-11-23T15:33:40.994Z",
+      "customerId": "2ba3ce1a-3ebd-40cb-8514-cfa8594e499e",
+      "paymentMethod": "card",
+      "errorMessage": "Insufficient funds"
+    },
+    {
+      "id": "a6b4d558-00ba-41d3-a15f-cc8925ff67bd",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 711.79,
+      "status": "failed",
+      "timestamp": "2025-12-05T07:42:07.124Z",
+      "customerId": "6a60cdc8-df4c-4aa7-923b-e23588f44dff",
+      "paymentMethod": "cash",
+      "errorMessage": "Network timeout"
+    },
+    {
+      "id": "4e054467-e5d7-4eba-b019-76d7af4e4283",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "terminalName": "Terminal-008",
+      "amount": 449.98,
+      "status": "failed",
+      "timestamp": "2025-11-08T13:26:34.561Z",
+      "customerId": "022d17e4-e4cb-47e3-bd22-f524e8e01043",
+      "paymentMethod": "mobile",
+      "errorMessage": "Network timeout"
+    },
+    {
+      "id": "f380f003-ebd4-451b-84dd-2054061d8028",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "terminalName": "Terminal-006",
+      "amount": 38.05,
+      "status": "failed",
+      "timestamp": "2025-11-19T16:13:07.910Z",
+      "customerId": "c28d7333-ce24-491d-9ac8-9f6e4b20a539",
+      "paymentMethod": "mobile",
+      "errorMessage": "Terminal error"
+    },
+    {
+      "id": "a5da1b65-06eb-4c96-806d-ed2c25ab27d6",
+      "terminalId": "2d0517c9-4d82-49e6-bd1b-6c8631c8425c",
+      "terminalName": "Terminal-011",
+      "amount": 674.05,
+      "status": "failed",
+      "timestamp": "2025-11-23T14:11:52.922Z",
+      "customerId": "16801bf6-f211-445f-a445-708f578f143e",
+      "paymentMethod": "card",
+      "errorMessage": "Connection lost"
+    },
+    {
+      "id": "7b35095e-cb7c-47cf-8c33-0339a18ae0ca",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 530.92,
+      "status": "success",
+      "timestamp": "2025-11-07T04:13:57.163Z",
+      "customerId": "0674b68a-e6d4-4804-b6cf-0ded81893f64",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "f483e30a-3838-41b8-adaf-7a3d6ea9cc3b",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 634.82,
+      "status": "failed",
+      "timestamp": "2025-11-07T20:58:56.437Z",
+      "customerId": "accbe4db-d53c-4d90-a34b-5eb8d67438cc",
+      "paymentMethod": "mobile",
+      "errorMessage": "Network timeout"
+    },
+    {
+      "id": "999d0db8-b5bc-48d1-b90e-21392d3f7780",
+      "terminalId": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "terminalName": "Terminal-001",
+      "amount": 562.3,
+      "status": "pending",
+      "timestamp": "2025-11-14T02:30:23.356Z",
+      "customerId": "a2f1a500-990e-473b-820f-f2f08ba9ab1b",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "c4372926-88e5-45d8-b187-3872e8a6d698",
+      "terminalId": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "terminalName": "Terminal-001",
+      "amount": 984.93,
+      "status": "failed",
+      "timestamp": "2025-11-18T16:51:31.885Z",
+      "customerId": "b072b72b-591d-42d9-9e8b-a1544bc7cd13",
+      "paymentMethod": "card",
+      "errorMessage": "Terminal error"
+    },
+    {
+      "id": "2a5ba30a-dd8b-42c9-9839-98b25e483f04",
+      "terminalId": "05efda70-3fe7-4d3b-8969-7e1abf260e91",
+      "terminalName": "Terminal-010",
+      "amount": 513.35,
+      "status": "pending",
+      "timestamp": "2025-11-15T13:21:31.374Z",
+      "customerId": "b34b221c-762e-4176-8e47-6ef569161d68",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "43c179e5-c073-44c7-b62e-5e8f68566107",
+      "terminalId": "33c60f31-03dc-4676-b370-0eca561c38de",
+      "terminalName": "Terminal-003",
+      "amount": 438.34,
+      "status": "pending",
+      "timestamp": "2025-12-05T00:28:59.311Z",
+      "customerId": "7ccede65-bc25-41a0-9cc4-325901441808",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "18dc1e6f-7da6-4473-9ad4-be44bfabd07b",
+      "terminalId": null,
+      "terminalName": "Terminal-015",
+      "amount": 372.8,
+      "status": "pending",
+      "timestamp": "2025-11-28T19:28:08.734Z",
+      "customerId": "cd5001c5-c3dc-4299-b465-cae2e3278005",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "fd8d66a5-1d89-4f88-9ff1-361e1a59f427",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "terminalName": "Terminal-009",
+      "amount": 18.77,
+      "status": "pending",
+      "timestamp": "2025-11-29T02:28:01.373Z",
+      "customerId": "e6cd8eaf-481e-41c7-b419-e69f17543246",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "d64a20ac-90ec-421c-9575-b96a4c867231",
+      "terminalId": "33c60f31-03dc-4676-b370-0eca561c38de",
+      "terminalName": "Terminal-003",
+      "amount": 267.73,
+      "status": "failed",
+      "timestamp": "2025-11-18T02:38:26.279Z",
+      "customerId": "7d1332e2-e709-4f56-93e7-25222df6efdb",
+      "paymentMethod": "cash",
+      "errorMessage": "Card declined"
+    },
+    {
+      "id": "ecdb7248-de3c-4cdd-9f55-6d2ef88fea44",
+      "terminalId": "e07150b2-24a4-47e4-b30b-b581ea151b67",
+      "terminalName": "Terminal-002",
+      "amount": 637.47,
+      "status": "success",
+      "timestamp": "2025-11-25T10:00:57.874Z",
+      "customerId": "b0da6d4f-8f4d-4c8b-9fce-bc9ee7d59beb",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "44e3b7b3-f9e5-472f-bbd8-2ef4531e6567",
+      "terminalId": "05efda70-3fe7-4d3b-8969-7e1abf260e91",
+      "terminalName": "Terminal-010",
+      "amount": 61.22,
+      "status": "success",
+      "timestamp": "2025-12-01T03:41:33.160Z",
+      "customerId": "c3edc560-51db-4fde-9b43-565791212b01",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "97e66985-7283-4452-8550-36af30d84276",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "terminalName": "Terminal-006",
+      "amount": 460.84,
+      "status": "failed",
+      "timestamp": "2025-11-18T12:44:34.659Z",
+      "customerId": "f14ab978-cbf0-4c1f-a5de-a84791d2b561",
+      "paymentMethod": "card",
+      "errorMessage": "Insufficient funds"
+    },
+    {
+      "id": "3370",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 519.05,
+      "status": "failed",
+      "timestamp": "2025-12-06T16:54:19.229Z",
+      "customerId": "23c19238-8ffa-431a-bf96-d0bde66220e2",
+      "paymentMethod": "card",
+      "errorMessage": "Card declined"
+    },
+    {
+      "id": "bbd2",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "terminalName": "Terminal-008",
+      "amount": 787.22,
+      "status": "success",
+      "timestamp": "2025-12-06T16:54:22.227Z",
+      "customerId": "605c79bc-0f50-4721-919e-0493283bf01e",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "a9f0",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 583.24,
+      "status": "success",
+      "timestamp": "2025-12-06T16:54:42.054Z",
+      "customerId": "f33c685e-0141-4a33-a59f-b4bb54644b2b",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "6fbe",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "terminalName": "Terminal-008",
+      "amount": 97.88,
+      "status": "success",
+      "timestamp": "2025-12-06T16:54:45.047Z",
+      "customerId": "24a39604-c550-4112-acbf-3a8753608679",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "d670",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 276.36,
+      "status": "success",
+      "timestamp": "2025-12-06T16:54:48.047Z",
+      "customerId": "8d33ccdd-cdde-49f0-a4a9-04a1385d74a0",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "cbc7",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 608.64,
+      "status": "success",
+      "timestamp": "2025-12-06T17:06:46.082Z",
+      "customerId": "61c8b975-cc9e-4cf6-8d68-880370340640",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "e0fd",
+      "terminalId": "05efda70-3fe7-4d3b-8969-7e1abf260e91",
+      "terminalName": "Terminal-010",
+      "amount": 88.66,
+      "status": "success",
+      "timestamp": "2025-12-06T17:06:49.069Z",
+      "customerId": "df8bf55f-af79-40b2-8372-19f65be2e674",
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "407f",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 893.2,
+      "status": "success",
+      "timestamp": "2025-12-09T16:03:00.522Z",
+      "customerId": "99dd67d0-7eef-43d5-b2d6-87543c7587ad",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "202e",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "terminalName": "Terminal-014",
+      "amount": 27.89,
+      "status": "success",
+      "timestamp": "2025-12-09T16:03:03.521Z",
+      "customerId": "f0cfc842-eb18-4223-bf45-849156575ef2",
+      "paymentMethod": "mobile"
+    },
+    {
+      "id": "9adf",
+      "terminalId": "05efda70-3fe7-4d3b-8969-7e1abf260e91",
+      "terminalName": "Terminal-010",
+      "amount": 12.35,
+      "status": "success",
+      "timestamp": "2025-12-09T16:03:06.522Z",
+      "customerId": "286d8634-d3d2-4bf8-a593-16f9d5098321",
+      "paymentMethod": "card"
+    },
+    {
+      "id": "f676",
+      "terminalId": "ec57d4f0-be3b-43ea-bb09-c8b19575f69a",
+      "terminalName": "Terminal-013",
+      "amount": 109.96,
+      "status": "success",
+      "timestamp": "2025-12-09T16:03:09.514Z",
+      "customerId": "dc316d78-deaf-4bf6-a903-3d0d9e07848c",
+      "paymentMethod": "cash"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "b0f3f2a2-d32b-4d16-bd78-688881f5b645",
+      "type": "terminal_offline",
+      "severity": "high",
+      "title": "Terminal Offline - Terminal-002",
+      "message": "Terminal Terminal-002 at University Campus is offline",
+      "terminalId": "e07150b2-24a4-47e4-b30b-b581ea151b67",
+      "timestamp": "2025-11-29T19:12:19.812Z",
+      "read": true
+    },
+    {
+      "id": "0ca79497-d433-44c2-9593-60c54e881a36",
+      "type": "terminal_offline",
+      "severity": "high",
+      "title": "Terminal Offline - Terminal-004",
+      "message": "Terminal Terminal-004 at Hospital Lobby is offline",
+      "terminalId": "23022788-bfe4-4ec3-b45b-a6a014ea363a",
+      "timestamp": "2025-12-01T22:19:48.570Z",
+      "read": true
+    },
+    {
+      "id": "11a0ff47-ed73-4be1-b1e1-a720c3ab3bc0",
+      "type": "terminal_offline",
+      "severity": "high",
+      "title": "Terminal Offline - Terminal-006",
+      "message": "Terminal Terminal-006 at University Campus is offline",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "timestamp": "2025-12-05T19:07:29.904Z",
+      "read": false
+    },
+    {
+      "id": "171663b4-1036-40fa-a77c-a5185b7cbda5",
+      "type": "terminal_offline",
+      "severity": "high",
+      "title": "Terminal Offline - Terminal-007",
+      "message": "Terminal Terminal-007 at University Campus is offline",
+      "terminalId": "1d309940-be94-4071-9f51-b150feef50da",
+      "timestamp": "2025-12-03T15:02:45.631Z",
+      "read": false
+    },
+    {
+      "id": "6b85282b-a493-42ab-a621-04e92b8041d0",
+      "type": "terminal_offline",
+      "severity": "high",
+      "title": "Terminal Offline - Terminal-009",
+      "message": "Terminal Terminal-009 at Business District is offline",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "timestamp": "2025-12-04T04:36:03.587Z",
+      "read": false
+    },
+    {
+      "id": "2dd9a65d-2225-4e13-95ec-bb88a33941cb",
+      "type": "terminal_offline",
+      "severity": "high",
+      "title": "Terminal Offline - Terminal-011",
+      "message": "Terminal Terminal-011 at Train Station is offline",
+      "terminalId": "2d0517c9-4d82-49e6-bd1b-6c8631c8425c",
+      "timestamp": "2025-12-01T12:01:49.401Z",
+      "read": false
+    },
+    {
+      "id": "a0fa9a17-2a4a-4332-bdf9-4a7e05d9dd82",
+      "type": "transaction_failed",
+      "severity": "medium",
+      "title": "Transaction Failed - Terminal-014",
+      "message": "Network timeout",
+      "terminalId": "f1a58778-b4cc-49e4-9bcf-6f05d184e9bb",
+      "transactionId": "fdca33dc-9bdd-4b07-942b-88e6f20c53af",
+      "timestamp": "2025-11-13T10:18:25.742Z",
+      "read": false
+    },
+    {
+      "id": "a788c84a-f3d8-4789-b74a-7425ce1bb194",
+      "type": "transaction_failed",
+      "severity": "medium",
+      "title": "Transaction Failed - Terminal-001",
+      "message": "Connection lost",
+      "terminalId": "3f63c91e-d998-4779-adf0-e1dd16ff5eec",
+      "transactionId": "9ca3c44a-baba-4fd2-a006-da59ac74a763",
+      "timestamp": "2025-11-07T03:48:01.307Z",
+      "read": false
+    },
+    {
+      "id": "a4bdeacc-2e21-42c0-9f1b-dbbe6aa56cfc",
+      "type": "transaction_failed",
+      "severity": "medium",
+      "title": "Transaction Failed - Terminal-008",
+      "message": "Insufficient funds",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "transactionId": "d15fce05-843c-4e6e-9e39-e2b272b0ff60",
+      "timestamp": "2025-11-19T00:28:48.483Z",
+      "read": false
+    },
+    {
+      "id": "169007a2-6db7-404b-998d-02bda22f602d",
+      "type": "transaction_failed",
+      "severity": "medium",
+      "title": "Transaction Failed - Terminal-006",
+      "message": "Terminal error",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "transactionId": "9d6d6cb3-744c-4486-befd-43bfa9f11479",
+      "timestamp": "2025-11-30T09:48:23.371Z",
+      "read": false
+    },
+    {
+      "id": "fb61adb9-28da-4f10-a2d3-3a83223a0929",
+      "type": "transaction_failed",
+      "severity": "medium",
+      "title": "Transaction Failed - Terminal-009",
+      "message": "Terminal error",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "transactionId": "bfcfede6-9902-46d7-891e-d38a4e91d0e2",
+      "timestamp": "2025-11-14T17:10:52.294Z",
+      "read": true
+    },
+    {
+      "id": "27e7cfc7-04cd-4a04-94b4-a3441021c53a",
+      "type": "transaction_failed",
+      "severity": "medium",
+      "title": "Transaction Failed - Terminal-008",
+      "message": "Card declined",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "transactionId": "83dec859-d4fe-4f17-90a8-d084c8fe04c2",
+      "timestamp": "2025-11-13T06:49:24.141Z",
+      "read": false
+    },
+    {
+      "id": "79264314-38c8-44df-b9ae-3c547c954ed9",
+      "type": "transaction_failed",
+      "severity": "medium",
+      "title": "Transaction Failed - Terminal-007",
+      "message": "Connection lost",
+      "terminalId": "1d309940-be94-4071-9f51-b150feef50da",
+      "transactionId": "468db451-a056-4229-af37-d8dc9ad3adb3",
+      "timestamp": "2025-11-21T08:23:38.101Z",
+      "read": false
+    },
+    {
+      "id": "2be484c7-7948-421c-8519-97727f121e9b",
+      "type": "transaction_failed",
+      "severity": "medium",
+      "title": "Transaction Failed - Terminal-009",
+      "message": "Terminal error",
+      "terminalId": "2a69f60f-cdb2-4976-8742-854021dd3da4",
+      "transactionId": "29bae3bd-7072-4d5d-8877-00e74eac2612",
+      "timestamp": "2025-11-18T19:43:01.980Z",
+      "read": false
+    },
+    {
+      "id": "2d9dbb89-1666-4ada-89a6-4ccf5446db2d",
+      "type": "transaction_failed",
+      "severity": "medium",
+      "title": "Transaction Failed - Terminal-015",
+      "message": "Network timeout",
+      "terminalId": null,
+      "transactionId": "1c9f426e-22f3-417d-90df-6d25123b96a1",
+      "timestamp": "2025-11-21T17:20:17.789Z",
+      "read": false
+    },
+    {
+      "id": "6f376ec5-6d13-440b-9b0b-365061d32ff1",
+      "type": "transaction_failed",
+      "severity": "medium",
+      "title": "Transaction Failed - Terminal-008",
+      "message": "Card declined",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "transactionId": "112bd004-c75d-468e-a086-39cd4b5422eb",
+      "timestamp": "2025-11-30T06:48:25.810Z",
+      "read": false
+    },
+    {
+      "id": "9ad9b44b-042e-411a-af4a-aeebfdda0960",
+      "type": "transaction_failed",
+      "severity": "high",
+      "title": "Solvo adficio debitis debeo teneo adimpleo virga succedo.",
+      "message": "Sponte quisquam tabula cohors. Adimpleo consequatur dignissimos comis incidunt tantum animus cilicium uberrime atavus. Corrumpo apostolus trans tripudio attollo corroboro crinis vita aer vivo.",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "timestamp": "2025-12-01T08:30:45.408Z",
+      "read": true
+    },
+    {
+      "id": "a2226c51-0b8b-4899-87ca-d1649aef1f1c",
+      "type": "system_error",
+      "severity": "medium",
+      "title": "Voco vigilo vulgivagus studio.",
+      "message": "Dedico campana amo. Claudeo adipiscor umbra valeo necessitatibus. Deorsum cometes vinco.",
+      "terminalId": "b35915dc-9708-4cdf-92c1-d4ef394d3f3c",
+      "timestamp": "2025-11-23T21:22:26.934Z",
+      "read": true
+    },
+    {
+      "id": "6031fa01-ea25-4aa6-a5bc-e6545ee2a144",
+      "type": "terminal_offline",
+      "severity": "low",
+      "title": "Aequus eius tero xiphias deficio patria antea reiciendis voluptas patior.",
+      "message": "Ante concido tumultus vere substantia decretum. Depono vorago tabesco acies. Ambitus cernuus soleo facere contabesco aeger.",
+      "terminalId": "3b865f1e-5bc5-4692-bef3-b7cb61a9b642",
+      "timestamp": "2025-11-25T21:50:26.694Z",
+      "read": true
+    },
+    {
+      "id": "12946ade-0ac7-4c43-8229-e74e4362bf06",
+      "type": "maintenance_required",
+      "severity": "medium",
+      "title": "Attollo autus incidunt totidem atrocitas barba delego.",
+      "message": "Victoria somniculosus summisse abutor. Consequatur cupiditate demonstro caute est suscipit totidem demum asper. Cupressus vado appono dolor defendo vulnus.",
+      "terminalId": null,
+      "timestamp": "2025-12-03T14:58:40.153Z",
+      "read": true
+    },
+    {
+      "id": "8e288292-dd67-43bc-95c2-71f879f31a3f",
+      "type": "transaction_failed",
+      "severity": "critical",
+      "title": "Alienus defungo collum dedecor audeo decerno calcar volup.",
+      "message": "Delicate fugit deduco tremo stipes tracto arca caterva verbum architecto. Inventore tempus decretum xiphias thema taedium. Similique trans aeternus vulpes umbra quia statua desolo.",
+      "terminalId": "1d309940-be94-4071-9f51-b150feef50da",
+      "timestamp": "2025-12-03T20:37:14.277Z",
+      "read": true
+    }
+  ]
+}

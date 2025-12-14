@@ -1,0 +1,16 @@
+<nav class="bg-white shadow-lg h-full w-64 flex flex-col">
+  <div class="p-6 border-b">
+    <h1 class="text-2xl font-bold text-gray-800">TerminalFlow</h1>
+    <p class="text-sm text-gray-500 mt-1">Admin Dashboard</p>
+  </div>
+  
+  <mat-nav-list class="flex-1 py-4">
+    @for (item of menuItems; track item.path) {
+      <a mat-list-item [routerLink]="item.path" routerLinkActive="bg-blue-50 text-blue-600" 
+         class="mx-2 rounded-lg mb-1">
+        <span matListItemTitle>{{ item.label }}</span>
+      </a>
+    }
+  </mat-nav-list>
+</nav>
+

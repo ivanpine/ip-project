@@ -1,0 +1,98 @@
+<div class="p-6 space-y-6">
+  <div class="flex justify-between items-center">
+    <h1 class="text-3xl font-bold text-gray-800">Dashboard</h1>
+    <button mat-raised-button [color]="isSimulating ? 'warn' : 'primary'" 
+            (click)="toggleSimulation()">
+      {{ isSimulating ? 'Stop Simulation' : 'Start Simulation' }}
+    </button>
+  </div>
+
+  <!-- KPI Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <mat-card class="p-6">
+      <div>
+        <p class="text-gray-500 text-sm">Total Transactions</p>
+        <h2 class="text-3xl font-bold text-gray-800 mt-2">
+          {{ totalTransactions$ | async }}
+        </h2>
+      </div>
+    </mat-card>
+
+    <mat-card class="p-6">
+      <div>
+        <p class="text-gray-500 text-sm">Active Terminals</p>
+        <h2 class="text-3xl font-bold text-gray-800 mt-2">
+          {{ activeTerminals$ | async }}
+        </h2>
+      </div>
+    </mat-card>
+
+    <mat-card class="p-6">
+      <div>
+        <p class="text-gray-500 text-sm">Failure Rate</p>
+        <h2 class="text-3xl font-bold text-gray-800 mt-2">
+          {{ failureRate$ | async | number:'1.1-1' }}%
+        </h2>
+      </div>
+    </mat-card>
+  </div>
+
+  <!-- Charts -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+    <mat-card class="p-6">
+      <h3 class="text-xl font-semibold mb-4">Transaction Volume (24h)</h3>
+      <div class="h-64">
+        <canvas baseChart
+                [type]="'line'"
+                [data]="transactionChartData"
+                [options]="chartOptions">
+        </canvas>
+      </div>
+    </mat-card>
+
+    <mat-card class="p-6">
+      <h3 class="text-xl font-semibold mb-4">Terminal Status</h3>
+      <div class="h-64">
+        <canvas baseChart
+                [type]="'doughnut'"
+                [data]="statusChartData"
+                [options]="chartOptions">
+        </canvas>
+      </div>
+    </mat-card>
+  </div>
+
+  <!-- Recent Transactions -->
+  <mat-card class="p-6">
+    <h3 class="text-xl font-semibold mb-4">Recent Transactions</h3>
+    <div class="overflow-x-auto">
+      <table class="w-full">
+        <thead>
+          <tr class="border-b">
+            <th class="text-left p-2">Terminal</th>
+            <th class="text-left p-2">Amount</th>
+            <th class="text-left p-2">Status</th>
+            <th class="text-left p-2">Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (transaction of recentTransactions$ | async; track transaction.id) {
+            <tr class="border-b hover:bg-gray-50">
+              <td class="p-2">{{ transaction.terminalName }}</td>
+              <td class="p-2">${{ transaction.amount | number:'1.2-2' }}</td>
+              <td class="p-2">
+                <span [class]="transaction.status === 'success' ? 'text-green-600' : 'text-red-600'">
+                  {{ transaction.status }}
+                </span>
+              </td>
+              <td class="p-2 text-sm text-gray-500">
+                {{ transaction.timestamp | date:'short' }}
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </mat-card>
+</div>
+

@@ -1,59 +1,148 @@
-# IpProject
+# TerminalFlow Admin Dashboard
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.19.
+A responsive Angular-based admin dashboard for managing and monitoring transaction terminals (payment kiosks, POS systems, self-service machines).
 
-## Development server
+## Features
 
-To start a local development server, run:
+- **Dashboard**: KPIs, charts, and recent transactions feed
+- **Terminal Management**: View, create, edit, and delete terminals with search and filtering
+- **Transactions**: Live transaction feed with filtering and CSV export
+- **Alerts**: System alerts for offline terminals and failed transactions
+- **Role-based UI**: Admin (full access) and Viewer (read-only) modes
+- **Real-time Simulation**: Simulate transactions with automatic alert generation
 
+## Tech Stack
+
+- Angular 19 (latest)
+- TypeScript
+- RxJS for async operations and real-time simulation
+- Angular Material + Tailwind CSS for UI
+- Chart.js (via ng2-charts) for data visualization
+- json-server + faker.js for mock backend API
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
+
+1. Install dependencies:
 ```bash
-ng serve
+npm install
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
+2. Generate mock data:
 ```bash
-ng generate component component-name
+npm run generate-data
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+This will create a `db.json` file with sample terminals, transactions, and alerts.
 
+### Running the Application
+
+You need to run two servers:
+
+1. **Start the mock backend server** (in one terminal):
 ```bash
-ng generate --help
+npm run server
+```
+This starts json-server on `http://localhost:3000`
+
+2. **Start the Angular development server** (in another terminal):
+```bash
+npm start
+```
+This starts the Angular app on `http://localhost:4200`
+
+Open your browser and navigate to `http://localhost:4200`
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── components/          # Reusable components (Sidebar, Header)
+│   ├── pages/               # Main page components
+│   │   ├── dashboard/       # Dashboard with KPIs and charts
+│   │   ├── terminals/       # Terminal management
+│   │   ├── transactions/    # Transaction log
+│   │   ├── alerts/          # Alerts feed
+│   │   └── settings/        # Settings and role switcher
+│   ├── services/            # Business logic services
+│   │   ├── api.service.ts   # HTTP API calls
+│   │   ├── state.service.ts # State management
+│   │   └── simulation.service.ts # Transaction simulation
+│   └── models/              # TypeScript interfaces
+├── styles.css               # Global styles with Tailwind
+└── index.html
 ```
 
-## Building
+## Available Scripts
 
-To build the project run:
+- `npm start` - Start Angular development server
+- `npm run build` - Build for production
+- `npm run server` - Start json-server mock API
+- `npm run generate-data` - Generate new mock data
+- `npm test` - Run unit tests
 
-```bash
-ng build
-```
+## Features in Detail
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### Dashboard
+- Real-time KPI widgets (Total Transactions, Active Terminals, Failure Rate)
+- Interactive charts (Line chart for transaction volume, Doughnut chart for terminal status)
+- Recent transactions feed
+- Simulation toggle to start/stop transaction generation
 
-## Running unit tests
+### Terminals
+- View all terminals with status (Online/Offline/Maintenance)
+- Create new terminals
+- Edit terminal details
+- Delete terminals
+- Search and filter by name, location, or status
+- Role-based access control (Admin can edit, Viewer is read-only)
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+### Transactions
+- Live transaction feed
+- Filter by date, terminal, status
+- Expandable transaction details
+- Export to CSV functionality
 
-```bash
-ng test
-```
+### Alerts
+- Real-time alert feed
+- Mark alerts as read
+- Automatic alerts for offline terminals and failed transactions
+- Severity-based color coding
 
-## Running end-to-end tests
+### Settings
+- Role switcher (Admin/Viewer)
+- UI updates dynamically based on role
 
-For end-to-end (e2e) testing, run:
+## Mock Backend
 
-```bash
-ng e2e
-```
+The application uses `json-server` as a mock REST API. The API endpoints are:
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+- `GET /terminals` - Get all terminals
+- `GET /terminals/:id` - Get terminal by ID
+- `POST /terminals` - Create terminal
+- `PATCH /terminals/:id` - Update terminal
+- `DELETE /terminals/:id` - Delete terminal
+- `GET /transactions` - Get all transactions
+- `POST /transactions` - Create transaction
+- `GET /alerts` - Get all alerts
+- `PATCH /alerts/:id` - Update alert
 
-## Additional Resources
+## Development
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+The project uses:
+- **Standalone Components**: All components are standalone
+- **RxJS Observables**: For reactive state management
+- **Angular Material**: For UI components
+- **Tailwind CSS**: For utility-first styling
+- **TypeScript**: Strict typing throughout
+
+## License
+
+This project is for educational purposes.

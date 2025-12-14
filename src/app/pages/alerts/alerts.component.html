@@ -1,0 +1,66 @@
+<div class="p-6 space-y-6">
+  <div class="flex justify-between items-center">
+    <h1 class="text-3xl font-bold text-gray-800">Alerts</h1>
+    <button mat-raised-button color="primary" (click)="markAllAsRead()">
+      Mark All as Read
+    </button>
+  </div>
+
+  <!-- Unread Alerts -->
+  <div>
+    <h2 class="text-2xl font-semibold mb-4">Unread Alerts</h2>
+    <div class="space-y-4">
+      @for (alert of unreadAlerts$ | async; track alert.id) {
+        <mat-card class="p-4 border-l-4" [class.border-red-500]="alert.severity === 'critical'"
+                  [class.border-orange-500]="alert.severity === 'high'"
+                  [class.border-yellow-500]="alert.severity === 'medium'"
+                  [class.border-blue-500]="alert.severity === 'low'">
+          <div class="flex items-start justify-between">
+            <div class="flex-1">
+              <div class="flex items-center gap-3 mb-2">
+                <h3 class="text-lg font-semibold">{{ alert.title }}</h3>
+                <mat-chip [class]="getSeverityColor(alert.severity) + ' text-white'">
+                  {{ alert.severity }}
+                </mat-chip>
+              </div>
+              <p class="text-gray-600 mb-2">{{ alert.message }}</p>
+              <p class="text-sm text-gray-500">{{ alert.timestamp | date:'short' }}</p>
+            </div>
+            <button mat-button (click)="markAsRead(alert.id)">
+              Mark Read
+            </button>
+          </div>
+        </mat-card>
+      }
+      @if ((unreadAlerts$ | async)?.length === 0) {
+        <p class="text-gray-500 text-center py-8">No unread alerts</p>
+      }
+    </div>
+  </div>
+
+  <!-- Read Alerts -->
+  <div>
+    <h2 class="text-2xl font-semibold mb-4">Read Alerts</h2>
+    <div class="space-y-4">
+      @for (alert of readAlerts$ | async; track alert.id) {
+        <mat-card class="p-4 opacity-75">
+          <div class="flex items-start justify-between">
+            <div class="flex-1">
+              <div class="flex items-center gap-3 mb-2">
+                <h3 class="text-lg font-semibold text-gray-600">{{ alert.title }}</h3>
+                <mat-chip class="bg-gray-300 text-gray-700">{{ alert.severity }}</mat-chip>
+              </div>
+              <p class="text-gray-500 mb-2">{{ alert.message }}</p>
+              <p class="text-sm text-gray-400">{{ alert.timestamp | date:'short' }}</p>
+            </div>
+            <span class="text-green-500 text-sm">Read</span>
+          </div>
+        </mat-card>
+      }
+      @if ((readAlerts$ | async)?.length === 0) {
+        <p class="text-gray-500 text-center py-8">No read alerts</p>
+      }
+    </div>
+  </div>
+</div>
+

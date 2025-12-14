@@ -1,0 +1,35 @@
+<div class="p-6 space-y-6">
+  <h1 class="text-3xl font-bold text-gray-800">Settings</h1>
+
+  <mat-card class="p-6">
+    <h2 class="text-2xl font-semibold mb-4">User Role</h2>
+    <p class="text-gray-600 mb-4">
+      Switch between Admin and Viewer roles. Admin has full access to create, edit, and delete operations.
+      Viewer has read-only access.
+    </p>
+    
+    <mat-form-field class="w-full md:w-64">
+      <mat-label>Current Role</mat-label>
+      <mat-select [(ngModel)]="selectedRole" (ngModelChange)="onRoleChange()">
+        @for (role of roles; track role.value) {
+          <mat-option [value]="role.value">{{ role.label }}</mat-option>
+        }
+      </mat-select>
+    </mat-form-field>
+
+    <div class="mt-4 p-4 bg-blue-50 rounded-lg">
+      <p class="text-sm text-blue-800">
+        <strong>Current Role:</strong> 
+        <span class="font-semibold">{{ currentRole$ | async }}</span>
+      </p>
+      <p class="text-sm text-blue-600 mt-2">
+        @if (selectedRole === 'admin') {
+          You have full access to all features including creating, editing, and deleting terminals.
+        } @else {
+          You have read-only access. You can view data but cannot make changes.
+        }
+      </p>
+    </div>
+  </mat-card>
+</div>
+

@@ -1,0 +1,21 @@
+<mat-toolbar class="bg-white shadow-md">
+  <div class="flex items-center justify-between w-full px-4">
+    <div class="flex items-center gap-4">
+      <button mat-button [routerLink]="['/alerts']" class="relative">
+        Alerts
+        @if (unreadAlertsCount$ | async; as count) {
+          @if (count > 0) {
+            <span class="ml-2 bg-red-500 text-white text-xs rounded-full px-2 py-0.5">
+              {{ count }}
+            </span>
+          }
+        }
+      </button>
+    </div>
+    
+    <div class="flex items-center gap-4">
+      <span class="text-sm text-gray-600">Welcome, Ivan </span>
+    </div>
+  </div>
+</mat-toolbar>
+
